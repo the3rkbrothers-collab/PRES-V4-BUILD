@@ -28,6 +28,7 @@ public final class VBVModToggles {
             case "shulkerboxtooltip":
             case "custom-crosshair":
             case "vbv-potion-hud":
+            case "pres-auto-totem":
             case "vbv-inventory-sorter":
             case "chatheads":
             case "punchy":
@@ -58,6 +59,7 @@ public final class VBVModToggles {
             case "shulkerboxtooltip": return VBVShulkerViewer.enabled;
             case "custom-crosshair": return VBVCrosshairConfig.enabled;
             case "vbv-potion-hud": return VBVPotionHud.enabled;
+            case "pres-auto-totem": return PRESAutoTotem.enabled;
             case "vbv-inventory-sorter": return VBVInventorySorter.enabled;
             case "chatheads": return VBVChatHeads.enabled;
             case "punchy": return VBVPunchy.isEnabled();
@@ -91,6 +93,7 @@ public final class VBVModToggles {
             case "shulkerboxtooltip": VBVShulkerViewer.enabled = enabled; break;
             case "custom-crosshair": VBVCrosshairConfig.enabled = enabled; break;
             case "vbv-potion-hud": VBVPotionHud.enabled = enabled; break;
+            case "pres-auto-totem": PRESAutoTotem.enabled = enabled; break;
             case "vbv-inventory-sorter": VBVInventorySorter.enabled = enabled; break;
             case "chatheads": VBVChatHeads.enabled = enabled; break;
             case "punchy": VBVPunchy.setEnabled(enabled); break;
