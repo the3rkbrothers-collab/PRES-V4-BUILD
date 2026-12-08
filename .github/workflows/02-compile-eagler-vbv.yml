@@ -521,13 +521,13 @@ jobs:
       - name: Build standalone Eaglercraft 26.2 u2 HTML
         working-directory: eaglercraft-u2
         env:
-          EAGLER_LINK_CAP_MIB: "6500"
-          EAGLER_LINK_HEAP_MIB: "5500"
-          EAGLER_SERVER_LINK_CAP_MIB: "6500"
-          EAGLER_SERVER_LINK_HEAP_MIB: "5500"
-          EAGLER_BUILD_CAP_MIB: "6500"
-          EAGLER_BROTLI_QUALITY: "4"
-          EAGLER_COMPRESS_JOBS: "1"
+          EAGLER_LINK_CAP_MIB: "13312"
+          EAGLER_LINK_HEAP_MIB: "11264"
+          EAGLER_SERVER_LINK_CAP_MIB: "13312"
+          EAGLER_SERVER_LINK_HEAP_MIB: "11264"
+          EAGLER_BUILD_CAP_MIB: "13312"
+          EAGLER_BROTLI_QUALITY: "6"
+          EAGLER_COMPRESS_JOBS: "3"
         run: |
           set -euo pipefail
           npm run build:single -- --output "$GITHUB_WORKSPACE/eaglercraft-26.2-vbv-herz.html"
