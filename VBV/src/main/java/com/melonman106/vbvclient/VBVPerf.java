@@ -236,13 +236,16 @@ public final class VBVPerf {
         VBVCem.setAnimationsEnabled(false);
         VBVCtm.setEnabled(false);
         VBVEntityCulling.setEnabled(true);
+        VBVMemory.setEnabled(true);
         VBVAdaptive.setEnabled(true);
         // Painting explored chunks into the world map is a per-chunk cost with no frame-rate payoff.
+        VBVMiniMap.enabled = false;
         VBVWorldMap.setTerrainCaptureEnabled(false);
         VBVExtraFeatures.setDebugHudEnabled(false);
         // A still backdrop removes the per-frame blend in the menu.
         VBVPanoramaOverlay.setMotion(false);
-        meter = true;
+        // Keep diagnostics available on demand, without drawing the overlay every frame.
+        meter = false;
         try {
             VBVConfigStore.saveAll();
         } catch (Throwable ignored) {
