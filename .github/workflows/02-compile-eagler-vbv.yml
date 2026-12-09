@@ -116,7 +116,6 @@ jobs:
               s = f.read_text()
               assert s.count(old) == 1, (name, old)
               f.write_text(s.replace(old, new, 1))
-          edit("PRESAutoTotem.java", "cooldown = 2;", "cooldown = 0;")
           edit("VBVLowHealthPulse.java", "if(!VBVLowHealthConfig.enabled)return;", "if (Boolean.TRUE.booleanValue()) return;")
           edit("VBVLowHealthConfig.java", "enabled=true", "enabled=false")
           edit("VBVPanoramaOverlay.java", "private static boolean motion = true;", "private static boolean motion = false;")
