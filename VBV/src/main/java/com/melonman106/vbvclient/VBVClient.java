@@ -84,6 +84,7 @@ public final class VBVClient {
         reg("vbv-potion-hud", "Potion HUD", "1.5.3", "melonman106",
             "Lists active status effects with their icon, amplifier and remaining time in a compact HUD panel, replacing the vanilla effect icons while it is enabled.", "vbvclient:textures/mods/vbv-potion-hud.png");
         reg("pres-auto-totem", "PRES Auto Totem", "0.1-test", "PRES", "Experimental empty-offhand refill from inventory. Use only where permitted.", "vbvclient:textures/mods/vbv-inventory-sorter.png");
+          reg("pres-esp", "PRES ESP", "0.1-test", "PRES", "Lightweight player ESP. Use only where permitted.", "vbvclient:textures/mods/vbv-inventory-sorter.png");
         reg("vbv-inventory-sorter", "Inventory Sorter", "1.5.3", "melonman106",
             "Sorts the 27 backpack slots, or the open chest, barrel, ender chest or shulker box, by item name and merges partial stacks; the hotbar is left alone.", "vbvclient:textures/mods/vbv-inventory-sorter.png");
         reg("vbv-screenshot-manager", "Screenshot Manager", "1.5.3", "melonman106",
